@@ -1,0 +1,34 @@
+### Hi, I'm Ilyass Naji
+
+Final-year engineering student in **Networks & Information Security** (ENSIAS Rabat and ISIMA Clermont-Ferrand).
+I am looking for an **end-of-studies internship in cybersecurity** (SOC, CTI, pentest or DevSecOps).
+
+**Focus areas**
+
+- **Defensive**: SIEM/XDR detection and automated response (Wazuh, Suricata), log analysis, network security.
+- **Offensive**: lab pentesting on Hack The Box / TryHackMe, recon automation, network attacks (ARP spoofing) studied to detect them.
+- **DevSecOps**: CI security gates (SAST, secret scanning, tests), containers, Kubernetes and Helm.
+
+**Certifications**
+
+- CSNA: Stormshield Certified Network Administrator
+- IBM Cybersecurity Analyst Professional Certificate
+
+**Skills and tools**
+Python, Java, TypeScript, C#, PHP · Wazuh, Suricata, Nmap, ffuf, Bettercap · Docker, Kubernetes, Helm, GitHub Actions · ruff, bandit, gitleaks · Linux, Stormshield firewalls
+
+### Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Ai-Pentesting-](https://github.com/IlyassNaji/Ai-Pentesting-) | Autonomous pentest orchestrator for HTB/THM labs: local LLM mission planning, recon agents, SQLite evidence store, CI with SAST and secret scanning | Python, Ollama, Nmap, GitHub Actions |
+| [Synergie-SIEM-XDR](https://github.com/IlyassNaji/Synergie-SIEM-XDR) | Design of a SIEM-XDR synergy for threat detection and active response (ENSIAS project report) | Wazuh, Suricata, VirusTotal, Docker |
+| [Hezz2](https://github.com/IlyassNaji/Hezz2) | Real-time multiplayer card game with server-authoritative state, deployed on Kubernetes with Helm | Angular 20, Colyseus, Helm, Traefik |
+| [Steganography](https://github.com/IlyassNaji/Steganography) | AES-256 encrypted message hiding in PNG images with password-dependent bit planes | Python, PyCryptodome, NumPy |
+| [NETCUT](https://github.com/IlyassNaji/NETCUT) | ARP-spoofing network monitor built for lab study of MITM attacks and their detection | Flask, React, Bettercap |
+| [safemind](https://github.com/IlyassNaji/safemind) | Caregiver app with geofenced safe zones, medication reminders and Firebase alerts | Flutter, Firebase, Google Maps |
+
+### Contact
+
+- LinkedIn: _[add link]_
+- Email: _[add address]_
