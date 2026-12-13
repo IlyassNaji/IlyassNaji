@@ -30,5 +30,6 @@ Python, Java, TypeScript, C#, PHP · Wazuh, Suricata, Nmap, ffuf, Bettercap · D
 
 ### Contact
 
-- LinkedIn: _[add link]_
-- Email: _[add address]_
+- LinkedIn: [linkedin.com/in/ilyass-naji](https://www.linkedin.com/in/ilyass-naji/)
+- Email: [ilyass.naji@etu.isima.fr](mailto:ilyass.naji@etu.isima.fr)
+- Hack The Box: [profile](https://profile.hackthebox.com/profile/019c2ff0-afc1-71f4-bd3a-099c9b7b68f4)
