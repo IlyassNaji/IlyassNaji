@@ -27,6 +27,7 @@ Python, Java, TypeScript, C#, PHP · Wazuh, Suricata, Nmap, ffuf, Bettercap · D
 | [Steganography](https://github.com/IlyassNaji/Steganography) | AES-256 encrypted message hiding in PNG images with password-dependent bit planes | Python, PyCryptodome, NumPy |
 | [NETCUT](https://github.com/IlyassNaji/NETCUT) | ARP-spoofing network monitor built for lab study of MITM attacks and their detection | Flask, React, Bettercap |
 | [safemind](https://github.com/IlyassNaji/safemind) | Caregiver app with geofenced safe zones, medication reminders and Firebase alerts | Flutter, Firebase, Google Maps |
+| [musicstore](https://github.com/briw4/musicstore) | Full-stack music store (team project) with JWT roles, transactional orders and browser tests; CI publishes a Docker image to GHCR | Spring Boot, Angular 21, H2, Docker, GitHub Actions |
 
 ### Contact
 
