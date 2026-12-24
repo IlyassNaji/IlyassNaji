@@ -21,6 +21,8 @@ Python, Java, TypeScript, C#, PHP · Wazuh, Suricata, Nmap, ffuf, Bettercap · D
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Phalanx](https://github.com/IlyassNaji/Phalanx) | Autonomous AI pentest platform, my enhanced version of ARTEX: planner and worker agents, a self-debrief that learns from each run, CTF mode with VPN tunnels, a stealth toggle and a noise governor | Go, TypeScript, Docker, LLM agents |
+| [Aegis](https://github.com/IlyassNaji/Aegis) | Autonomous AI defender built to face Phalanx: Wazuh and eBPF sensing, an LLM brain whose every action passes a signed policy gate, and a tamper-evident audit log | Python, Wazuh, eBPF, Azure |
 | [Ai-Pentesting-](https://github.com/IlyassNaji/Ai-Pentesting-) | Autonomous pentest orchestrator for HTB/THM labs: local LLM mission planning, recon agents, SQLite evidence store, CI with SAST and secret scanning | Python, Ollama, Nmap, GitHub Actions |
 | [Synergie-SIEM-XDR](https://github.com/IlyassNaji/Synergie-SIEM-XDR) | Design of a SIEM-XDR synergy for threat detection and active response (ENSIAS project report) | Wazuh, Suricata, VirusTotal, Docker |
 | [Hezz2](https://github.com/IlyassNaji/Hezz2) | Real-time multiplayer card game with server-authoritative state, deployed on Kubernetes with Helm | Angular 20, Colyseus, Helm, Traefik |
